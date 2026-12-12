@@ -1,0 +1,16 @@
+# Font
+font-family = ZedMono Nerd Font Mono
+font-size = 14
+
+# Theme
+theme = Gruvbox Dark
+
+# Window
+# Blank (not empty) title hides it; empty resets to the running program's title.
+title = " "
+background-opacity = 1
+window-padding-x = 8
+window-padding-y = 8
+
+# Mouse
+mouse-hide-while-typing = true

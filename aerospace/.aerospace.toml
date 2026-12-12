@@ -142,7 +142,7 @@ gaps.outer.right =      4
     alt-tab = 'focus-back-and-forth'
 
     # See: https://nikitabobko.github.io/AeroSpace/commands#mode
-    alt-semicolon = 'mode service'
+    alt-s = 'mode service'
 
 # 'service' binding mode declaration.
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes

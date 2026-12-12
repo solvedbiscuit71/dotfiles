@@ -24,7 +24,7 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 - [Ariv Tools](https://ariv.one/tools/)
 - [Battery Toolkit](https://github.com/mhaeuser/Battery-Toolkit)
 - [Dropshelf](https://pilotmoon.com/dropshelf/)
-- [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono)
+- [ZedMono Nerd Font](https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/ZedMono)
 - [Ice](https://github.com/jordanbaird/Ice)
 - [Obsidian](https://github.com/obsidianmd/obsidian-releases)
 - [SaneSideButtons](https://github.com/thealpa/SaneSideButtons)

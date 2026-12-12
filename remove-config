@@ -6,11 +6,13 @@ unlink $HOME/.zshrc
 rm $HOME/.zsh_config
 unlink $HOME/.gitconfig
 unlink $HOME/.config/alacritty/alacritty.toml
+unlink $HOME/.config/ghostty/config
 unlink $HOME/.config/nvim/init.lua
 unlink $HOME/.config/kanata/kanata.kbd
 unlink $HOME/Library/Application\ Support/Code/User/settings.json
 rm ~/.config/kanata/com.example.kanata.plist
 
 rmdir $HOME/.config/alacritty
+rmdir $HOME/.config/ghostty
 rmdir $HOME/.config/nvim
 rmdir $HOME/.config/kanata
