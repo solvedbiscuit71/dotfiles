@@ -8,6 +8,7 @@ theme = Gruvbox Dark
 # Window
 # Blank (not empty) title hides it; empty resets to the running program's title.
 title = " "
+macos-titlebar-proxy-icon = hidden
 background-opacity = 1
 window-padding-x = 8
 window-padding-y = 8
