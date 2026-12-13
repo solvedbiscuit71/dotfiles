@@ -44,6 +44,8 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 - [Ice](https://github.com/jordanbaird/Ice)
 - [Obsidian](https://github.com/obsidianmd/obsidian-releases)
 - [SaneSideButtons](https://github.com/thealpa/SaneSideButtons)
+- [Search](https://searchbrowser.app/)
 - [Stats](https://github.com/exelban/stats)
 - [Vicinae](https://www.vicinae.com)
 - [Vivaldi](https://vivaldi.com)
+- [Vorssaint](https://vorssaint.com/)
