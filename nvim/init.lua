@@ -15,7 +15,7 @@ end
 
 -- Set options
 vim.opt.completeopt = "menuone,noselect,fuzzy,nosort"
-vim.opt.cursorcolumn = true
+vim.opt.cursorcolumn = false
 vim.opt.cursorline = true
 vim.opt.ignorecase = true
 vim.opt.number = true
@@ -25,7 +25,7 @@ vim.opt.shiftwidth = 4
 vim.opt.smartcase = true
 vim.opt.smartindent = true
 vim.opt.tabstop = 4
-vim.opt.wrap = false
+vim.opt.wrap = true
 vim.opt.linebreak=true
 vim.g.mapleader = ' '
 
