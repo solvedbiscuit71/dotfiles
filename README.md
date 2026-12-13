@@ -1,3 +1,20 @@
+# Dotfiles
+
+Configuration for my current setup:
+
+| Tool | Role | Config |
+| --- | --- | --- |
+| [Ghostty](https://ghostty.org) | Terminal emulator | `ghostty/config` |
+| [Neovim](https://neovim.io) | Text editor | `nvim/init.lua` |
+| [Yazi](https://github.com/sxyazi/yazi) | File manager | `yazi/theme.toml` |
+| [Git](https://git-scm.com) | Version control | `git/.gitconfig` |
+| [Zsh](https://www.zsh.org) | Shell | `zsh/.zshrc` |
+
+Font: [ZedMono Nerd Font Mono](https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/ZedMono) at size 14.
+
+Configs for tools I no longer use (aerospace, alacritty, kanata, tmux, VS Code) are kept in the
+repository, but commented out of `install-config` and `remove-config`.
+
 # Installation
 
 Install Xcode
@@ -24,7 +41,6 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 - [Ariv Tools](https://ariv.one/tools/)
 - [Battery Toolkit](https://github.com/mhaeuser/Battery-Toolkit)
 - [Dropshelf](https://pilotmoon.com/dropshelf/)
-- [ZedMono Nerd Font](https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/ZedMono)
 - [Ice](https://github.com/jordanbaird/Ice)
 - [Obsidian](https://github.com/obsidianmd/obsidian-releases)
 - [SaneSideButtons](https://github.com/thealpa/SaneSideButtons)

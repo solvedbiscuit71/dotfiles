@@ -9,14 +9,11 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 alias ls='eza'
 alias la='eza -a'
 alias ll='eza -l'
-alias lt='tmux ls'
 alias lg="lazygit"
-alias nnn="nnn -CH -e"
 alias vi="nvim"
 alias vim="nvim"
 alias ve="python3 -m venv .venv"
 alias va="source .venv/bin/activate"
-alias ta="tmux attach -t"
 
 # bash-like prompt
 export PROMPT="%F{green}%n@%F{green}%m%f:%F{blue}%2~%f$ "

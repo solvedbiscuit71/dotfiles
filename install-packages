@@ -21,7 +21,11 @@ install_package() {
 
 install_package \
 	"brew packages" \
-	"brew install fd fzf gcc git lazygit neovim nnn pyenv ripgrep zoxide zsh-completions zsh-syntax-highlighting"
+	"brew install fd fzf gcc git lazygit neovim pyenv ripgrep zoxide zsh-completions zsh-syntax-highlighting yazi ffmpeg-full sevenzip jq resvg imagemagick-full font-symbols-only-nerd-font"
+
+install_package \
+	"brew links" \
+	"brew link ffmpeg-full imagemagick-full -f --overwrite"
 
 install_package \
 	"zsh plugin" \
