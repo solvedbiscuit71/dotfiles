@@ -1,0 +1,227 @@
+#:schema https://yazi-rs.github.io/schemas/theme.json
+# Gruvbox Dark, matching Ghostty's built-in "Gruvbox Dark" theme exactly
+# (bg #282828, fg #ebdbb2). Explicit hex only: no `[flavor]`, no ANSI names,
+# so nothing falls back to the harsh default `bg = "blue"` / `bg = "gray"` badges.
+
+# : Manager {{{
+
+[mgr]
+cwd = { fg = "#d5c4a1", bold = true }
+
+# Find
+find_keyword  = { fg = "#fabd2f", bold = true, underline = true }
+find_position = { fg = "#d3869b", bold = true }
+
+# Symlink
+symlink_target = { fg = "#928374", italic = true }
+
+# Marker
+marker_copied   = { fg = "#8ec07c", bg = "#8ec07c" }
+marker_cut      = { fg = "#fb4934", bg = "#fb4934" }
+marker_marked   = { fg = "#83a598", bg = "#83a598" }
+marker_selected = { fg = "#fabd2f", bg = "#fabd2f" }
+
+# Count
+count_copied   = { fg = "#282828", bg = "#8ec07c", bold = true }
+count_cut      = { fg = "#282828", bg = "#fb4934", bold = true }
+count_selected = { fg = "#282828", bg = "#fabd2f", bold = true }
+
+# Border
+border_symbol = "│"
+border_style  = { fg = "#504945" }
+
+# : }}}
+
+
+# : Indicator of hovered file {{{
+
+[indicator]
+parent  = { bg = "#32302f" }
+current = { bg = "#504945" }
+preview = { bg = "#32302f" }
+
+# : }}}
+
+
+# : Tabs {{{
+
+[tabs]
+active   = { fg = "#282828", bg = "#d79921", bold = true }
+inactive = { fg = "#a89984", bg = "#3c3836" }
+
+# : }}}
+
+
+# : Mode / status badges {{{
+
+[mode]
+normal_main = { fg = "#282828", bg = "#8ec07c", bold = true }
+normal_alt  = { fg = "#a89984", bg = "#3c3836" }
+
+select_main = { fg = "#282828", bg = "#fabd2f", bold = true }
+select_alt  = { fg = "#fabd2f", bg = "#3c3836" }
+
+unset_main = { fg = "#282828", bg = "#fb4934", bold = true }
+unset_alt  = { fg = "#fb4934", bg = "#3c3836" }
+
+# : }}}
+
+
+# : Status bar {{{
+
+[status]
+perm_type  = { fg = "#83a598" }
+perm_sep   = { fg = "#504945" }
+perm_read  = { fg = "#b8bb26" }
+perm_write = { fg = "#fabd2f" }
+perm_exec  = { fg = "#fb4934" }
+
+progress_label  = { fg = "#ebdbb2", bold = true }
+progress_normal = { fg = "#8ec07c", bg = "#3c3836" }
+progress_error  = { fg = "#282828", bg = "#fb4934" }
+
+# : }}}
+
+
+# : Which key {{{
+
+[which]
+border          = { fg = "#504945" }
+cand            = { fg = "#fabd2f", bold = true }
+rest            = { fg = "#665c54" }
+desc            = { fg = "#a89984" }
+separator_style = { fg = "#504945" }
+
+# : }}}
+
+
+# : Confirmation {{{
+
+[confirm]
+border  = { fg = "#504945" }
+title   = { fg = "#fabd2f", bold = true }
+btn_yes = { fg = "#282828", bg = "#8ec07c", bold = true }
+btn_no  = { fg = "#a89984" }
+
+# : }}}
+
+
+# : Spotter {{{
+
+[spot]
+border   = { fg = "#504945" }
+title    = { fg = "#fabd2f", bold = true }
+tbl_col  = { fg = "#83a598" }
+tbl_cell = { fg = "#282828", bg = "#fabd2f" }
+
+# : }}}
+
+
+# : Notification {{{
+
+[notify]
+title_info  = { fg = "#8ec07c" }
+title_warn  = { fg = "#fabd2f" }
+title_error = { fg = "#fb4934" }
+
+# : }}}
+
+
+# : Picker {{{
+
+[pick]
+border   = { fg = "#504945" }
+active   = { fg = "#fabd2f", bold = true }
+inactive = { fg = "#a89984" }
+
+# : }}}
+
+
+# : Input {{{
+
+[input]
+border   = { fg = "#504945" }
+title    = { fg = "#a89984" }
+value    = { fg = "#ebdbb2" }
+selected = { bg = "#504945" }
+
+# : }}}
+
+
+# : Completion {{{
+
+[cmp]
+border   = { fg = "#504945" }
+active   = { fg = "#282828", bg = "#83a598" }
+inactive = { fg = "#a89984" }
+
+# : }}}
+
+
+# : Task manager {{{
+
+[tasks]
+border  = { fg = "#504945" }
+title   = { fg = "#a89984" }
+hovered = { fg = "#fabd2f", bold = true }
+
+# : }}}
+
+
+# : Help menu {{{
+
+[help]
+border  = { fg = "#504945" }
+chord   = { fg = "#83a598" }
+action  = { fg = "#a89984" }
+hovered = { bg = "#504945", bold = true }
+
+# : }}}
+
+
+# : File-specific styles {{{
+
+[filetype]
+rules = [
+	# Image
+	{ mime = "**/image/*", fg = "#d3869b" },
+	# Media
+	{ mime = "**/{audio,video}/*", fg = "#b16286" },
+	# Archive
+	{ mime = "**/application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", fg = "#fabd2f" },
+	# Document
+	{ mime = "**/application/{pdf,doc,rtf}", fg = "#83a598" },
+	# Virtual file system
+	{ mime = "vfs/{absent,stale}", fg = "#928374" },
+	# Special file
+	{ url = "*", is = "orphan", fg = "#fbf1c7", bg = "#cc241d" },
+	{ url = "*", is = "exec"  , fg = "#b8bb26" },
+	{ url = "*", is = "dummy", fg = "#fbf1c7", bg = "#cc241d" },
+	{ url = "*/", is = "dummy", fg = "#fbf1c7", bg = "#cc241d" },
+	# Fallback
+	{ url = "*/", fg = "#83a598", bold = true }
+]
+
+# : }}}
+
+
+# : Icons {{{
+
+[icon]
+# No nvim-web-devicons per-type icons: one folder and one file icon for
+# everything. Empty lists replace the built-in name/extension/glob rules;
+# rendering then falls through to the `conds` below.
+dirs  = []
+files = []
+exts  = []
+globs = []
+
+conds = [
+	# One icon for every directory and one for every file, regardless of
+	# extension or metadata. Special states stay distinguishable via the
+	# `[filetype]` colors above.
+	# U+E5FE open folder, U+E5FF folder, U+F15B file
+	{ if = "dir & hovered", text = "\uE5FE", fg = "#83a598" },
+	{ if = "dir", text = "\uE5FF", fg = "#83a598" },
+	{ if = "!dir", text = "\uF15B", fg = "#a89984" },
+]
