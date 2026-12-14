@@ -3,6 +3,7 @@
 mkdir $HOME/.config/nvim
 mkdir $HOME/.config/ghostty
 mkdir $HOME/.config/yazi
+mkdir -p $HOME/.local/bin
 
 # Currently unused: aerospace, alacritty, kanata, tmux
 # mkdir $HOME/.config/alacritty
@@ -19,7 +20,9 @@ ln -s $PWD/git/.gitconfig $HOME/.gitconfig
 ln -s $PWD/ghostty/config $HOME/.config/ghostty/config
 ln -s $PWD/yazi/theme.toml $HOME/.config/yazi/theme.toml
 ln -s $PWD/yazi/init.lua $HOME/.config/yazi/init.lua
+ln -s $PWD/yazi/keymap.toml $HOME/.config/yazi/keymap.toml
 ln -s $PWD/nvim/init.lua $HOME/.config/nvim/init.lua
+ln -s $PWD/dragterm/bin/drag $HOME/.local/bin/drag
 
 # Replace $HOME with the expansion of $HOME
 # Currently unused: kanata

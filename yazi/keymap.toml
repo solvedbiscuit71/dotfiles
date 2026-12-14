@@ -1,0 +1,13 @@
+# `*` — drag selected files (or the hovered file when nothing is selected)
+# out of Yazi into any macOS drop target, via `drag` from ../dragterm/bin/drag.
+# `*` is unbound by default, so the `g*` "Go to" bindings stay intact.
+#
+# `%s` expands to shell-quoted selected paths, falling back to the hovered file,
+# so `set -- %s` builds the exact argv. Background task: the shell stays alive
+# until `drag` exits, and its failure/stderr shows up in Yazi's task log.
+[[mgr.prepend_keymap]]
+on   = "*"
+run  = '''
+shell -- command -v drag >/dev/null 2>&1 || { printf 'drag not found - build dragterm/bin/drag\n' >&2; exit 1; }; set -- %s; [ $# -eq 0 ] && exit 0; exec drag -- "$@"
+'''
+desc = "Drag selected/hovered files to another app"
