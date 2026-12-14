@@ -18,6 +18,7 @@ touch $HOME/.zsh_config
 ln -s $PWD/git/.gitconfig $HOME/.gitconfig
 ln -s $PWD/ghostty/config $HOME/.config/ghostty/config
 ln -s $PWD/yazi/theme.toml $HOME/.config/yazi/theme.toml
+ln -s $PWD/yazi/init.lua $HOME/.config/yazi/init.lua
 ln -s $PWD/nvim/init.lua $HOME/.config/nvim/init.lua
 
 # Replace $HOME with the expansion of $HOME

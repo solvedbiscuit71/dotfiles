@@ -13,6 +13,7 @@ rm $HOME/.zsh_config
 unlink $HOME/.gitconfig
 unlink $HOME/.config/ghostty/config
 unlink $HOME/.config/yazi/theme.toml
+unlink $HOME/.config/yazi/init.lua
 unlink $HOME/.config/nvim/init.lua
 
 # Currently unused: alacritty, kanata

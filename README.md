@@ -6,7 +6,7 @@ Configuration for my current setup:
 | --- | --- | --- |
 | [Ghostty](https://ghostty.org) | Terminal emulator | `ghostty/config` |
 | [Neovim](https://neovim.io) | Text editor | `nvim/init.lua` |
-| [Yazi](https://github.com/sxyazi/yazi) | File manager | `yazi/theme.toml` |
+| [Yazi](https://github.com/sxyazi/yazi) | File manager | `yazi/theme.toml`, `yazi/init.lua` |
 | [Git](https://git-scm.com) | Version control | `git/.gitconfig` |
 | [Zsh](https://www.zsh.org) | Shell | `zsh/.zshrc` |
 
