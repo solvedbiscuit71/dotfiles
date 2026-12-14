@@ -10,7 +10,7 @@ on   = "*"
 run  = '''
 shell -- command -v drag >/dev/null 2>&1 || { printf 'drag not found - build dragterm/bin/drag\n' >&2; exit 1; }; set -- %s; [ $# -eq 0 ] && exit 0; exec drag -- "$@"
 '''
-desc = "Drag selected/hovered files to another app"
+desc = "Drag selected files to another app"
 
 # Trash actions. Rename is inert on `trash://` URLs, so inside the trash `r`
 # restores instead; elsewhere it falls through to the stock before-ext rename.
